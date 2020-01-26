@@ -6,3 +6,17 @@ Link for installation: https://www.linuxtechi.com/install-nagios-core-rhel-8-cen
 
 password for everything is nagios
 user and useradmin is nagios with passwd of nagios
+
+links to sort when we can be fucked to do so:
+https://www.osradar.com/how-to-install-opennms-on-centos-rhel-8/
+https://www.opennms.org/en/install-centos
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories
+https://phoenixnap.com/kb/how-to-install-rpm-file-centos-linux
+https://www.hostinger.com/tutorials/how-to-install-postgresql-on-centos-7/
+
+
+Things actually used:
+https://www.linuxtechi.com/install-nagios-core-rhel-8-centos-8/
+https://www.cyberciti.biz/faq/howto-find-a-directory-linux-command/
+https://serverfault.com/questions/425808/i-cant-log-in-to-nagios-web-interface
+https://stackoverflow.com/questions/12966270/you-dont-have-permission-to-access-nagios-on-this-server
