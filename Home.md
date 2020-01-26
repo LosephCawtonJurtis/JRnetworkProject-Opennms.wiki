@@ -1,3 +1,3 @@
-Welcome to the JRnetworkProject-Opennms wiki!
+Welcome to the JRnetworkProject-nagios wiki!
 
-[[LAB OPENnms]]
+[[LAB nagios(Core only)]]
