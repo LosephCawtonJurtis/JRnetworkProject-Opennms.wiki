@@ -12,11 +12,11 @@ For our Server Monitoring Software we decided to use Nagios(Core Only). We found
 
 4.  Develop a test that shows an alert when one of your hosts go down (test on linux and windows)
 
-...
+nagstamon
 
 5.  Develop a test that shows an alert when one of your monitored assets hard drives passes a threshold (linux or windows).
 
-...
+https://discuss.newrelic.com/t/relic-solution-setting-up-disk-alerts-in-infrastructure/53268
 
 6.  Lastly, what are the pros and cons of this software, would you recommend it?
 
