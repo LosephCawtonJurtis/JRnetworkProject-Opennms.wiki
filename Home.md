@@ -21,3 +21,5 @@ https://www.cyberciti.biz/faq/howto-find-a-directory-linux-command/
 https://serverfault.com/questions/425808/i-cant-log-in-to-nagios-web-interface
 https://stackoverflow.com/questions/12966270/you-dont-have-permission-to-access-nagios-on-this-server
 https://linuxtechlab.com/adding-windows-host-to-nagios/ -Link to set up windows host for monitoring
+
+https://support.nagios.com/kb/article.php?id=515 link to install nrpe on centos
