@@ -23,3 +23,4 @@ https://stackoverflow.com/questions/12966270/you-dont-have-permission-to-access-
 https://linuxtechlab.com/adding-windows-host-to-nagios/ -Link to set up windows host for monitoring
 
 https://support.nagios.com/kb/article.php?id=515 link to install nrpe on centos
+https://linuxtechlab.com/nagios-adding-linux-hosts-nrpe/ "" "" ""
