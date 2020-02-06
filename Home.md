@@ -2,7 +2,8 @@ Welcome to the JRnetworkProject-nagios wiki!
 
 [[LAB nagios(Core only)]]
 
-Link for installation: https://www.linuxtechi.com/install-nagios-core-rhel-8-centos-8/
+Link for installation: 
+https://www.linuxtechi.com/install-nagios-core-rhel-8-centos-8/
 
 Troubleshooting Links:
 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories
