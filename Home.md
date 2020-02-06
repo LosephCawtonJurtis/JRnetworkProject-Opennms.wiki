@@ -24,3 +24,4 @@ https://linuxtechlab.com/adding-windows-host-to-nagios/ -Link to set up windows 
 
 https://support.nagios.com/kb/article.php?id=515 link to install nrpe on centos
 https://linuxtechlab.com/nagios-adding-linux-hosts-nrpe/ "" "" ""
+https://discuss.newrelic.com/t/relic-solution-setting-up-disk-alerts-in-infrastructure/53268
