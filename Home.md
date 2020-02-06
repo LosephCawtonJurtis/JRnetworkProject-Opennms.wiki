@@ -7,7 +7,6 @@ Link for installation: https://www.linuxtechi.com/install-nagios-core-rhel-8-cen
 password for everything is nagios
 user and useradmin is nagios with passwd of nagios
 
-links to sort when we can be fucked to do so:
 https://www.osradar.com/how-to-install-opennms-on-centos-rhel-8/
 https://www.opennms.org/en/install-centos
 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories
